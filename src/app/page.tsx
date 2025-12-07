@@ -165,7 +165,9 @@ export default function UserDashboard() {
       </div>
 
       <div className="absolute bottom-4 text-slate-600 text-xs text-center">
-        Powered by AI • <a href="/admin" className="hover:text-slate-400 transition-colors">Admin Login</a>
+        Powered by AI {process.env.NEXT_PUBLIC_APP_MODE !== 'user' && (
+          <>• <a href="/admin" className="hover:text-slate-400 transition-colors">Admin Login</a></>
+        )}
       </div>
     </div>
   );

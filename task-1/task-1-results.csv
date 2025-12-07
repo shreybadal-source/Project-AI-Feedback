@@ -1,0 +1,21 @@
+review,actual,Direct_pred,Direct_valid,FewShot_pred,FewShot_valid,CoT_pred,CoT_valid
+Simply the best pasta I've ever had. Truly authentic.,5,5,True,5,True,5,True
+The service was abysmal. Waiter was rude and ignored us.,1,1,True,1,True,1,True
+It was okay. Food was decent but nothing memorable.,3,3,True,3,True,3,True
+Great atmosphere but the prices are a bit steep for the portion size.,4,4,True,4,True,4,True
+Do not eat here. I got food poisoning.,1,1,True,1,True,1,True
+Incredible experience from start to finish. Highly recommend the steak.,5,5,True,5,True,5,True
+Mediocre at best. The soup was cold.,2,5,True,5,True,5,True
+"A solid choice for lunch. Quick service, good sandwiches.",4,4,True,4,True,4,True
+Filthy restrooms and sticky tables. Never again.,1,1,True,1,True,1,True
+Charming little spot with great coffee.,5,4,True,4,True,4,True
+Waited 45 minutes for a table even with a reservation.,2,3,True,3,True,3,True
+"The pizza crust was burnt, but the toppings were fresh.",3,3,True,3,True,3,True
+Exceptional service! The staff went above and beyond.,5,3,True,3,True,3,True
+Too noisy to have a conversation.,2,3,True,3,True,3,True
+"Delicious desserts, but the main course was lacking flavor.",3,3,True,3,True,3,True
+Five stars for the view alone! Food was great too.,5,4,True,4,True,4,True
+Overrated and overpriced.,2,3,True,3,True,3,True
+Good value for money. Large portions.,4,4,True,4,True,4,True
+The manager shouted at a customer. Unacceptable behavior.,1,3,True,3,True,3,True
+"Average food, average price. Nothing to write home about.",3,3,True,3,True,3,True

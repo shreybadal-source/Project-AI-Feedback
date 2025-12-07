@@ -1,0 +1,32 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Review {
+  id            String   @id @default(uuid())
+  rating        Int
+  content       String
+  response      String?
+  summary       String?
+  action        String?
+  promptVersion String?
+  metadata      Json?
+  createdAt     DateTime @default(now())
+
+  @@map("reviews")
+}
+
+model Log {
+  id        String   @id @default(uuid())
+  prompt    String
+  output    String
+  version   String?
+  timestamp DateTime @default(now())
+
+  @@map("logs")
+}

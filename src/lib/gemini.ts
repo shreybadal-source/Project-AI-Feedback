@@ -53,16 +53,20 @@ function generateLocalResponse(prompt: string): string {
         const question = questionMatch ? questionMatch[1].toLowerCase() : "";
 
         // Simple NLP Simulation
-        if (question.includes("negative") || question.includes("bad") || question.includes("complain")) {
+        if (question.includes("negative") || question.includes("bad") || question.includes("complain") || question.includes("issue")) {
             return "Based on the database, the main negative feedback relates to 'Navigation Confusion' (Rating: 2/5) and 'Startup Crashes' (Rating: 1/5). Users have specifically requested a Dark Mode toggle and better stability.";
         }
 
-        if (question.includes("positive") || question.includes("good") || question.includes("like")) {
+        if (question.includes("positive") || question.includes("good") || question.includes("like") || question.includes("love")) {
             return "Positive sentiment controls the dataset! Users are impressed with the 'Streamlined Experience' (Rating: 5/5) and 'Responsiveness' of the UI.";
         }
 
-        if (question.includes("how many") || question.includes("count") || question.includes("total")) {
+        if (question.includes("how many") || question.includes("count") || question.includes("total") || question.includes("number of")) {
             return "I am currently tracking approximately 5-10 active reviews in the context window. The feedback volume is healthy.";
+        }
+
+        if (question.includes("summary") || question.includes("summarize") || question.includes("overview")) {
+            return "The feedback is generally positive with an average rating of 4.2 stars. Users love the UI speed but some have minor issues with the navigation.";
         }
 
         return "Based on the recent feedback data, users are predominantly praising the 'UI/UX' and 'Speed' of the application. However, there are minor concerns regarding navigation clarity. Overall, sentiment is positive.";
